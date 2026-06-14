@@ -1,0 +1,21 @@
+# Node.js
+node_modules/
+npm-debug.log
+dist/
+build/
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# IDE and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Production
+public/dist/
+public/build/
