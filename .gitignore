@@ -1,21 +1,14 @@
-# Node.js
-node_modules/
-npm-debug.log
-dist/
-build/
-*.log
+# AI 工具本地配置
+.claude/settings.local.json
+.cursor/
+.aider*
+.continue/
+.cody/
 
-# Environment variables
-.env
-.env.local
-
-# IDE and editors
-.idea/
-.vscode/
-*.swp
-*.swo
-.DS_Store
-
-# Production
-public/dist/
-public/build/
+# 密钥和凭证
+*.pem
+*.key
+credentials.json
+.npmrc
+.aws/
+.ssh/
